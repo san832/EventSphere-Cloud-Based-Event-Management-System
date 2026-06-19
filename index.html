@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Cloud-Based Employee Leave Management System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>Employee Leave Management System</h1>
+<form id="leaveForm">
+<input type="text" id="name" placeholder="Employee Name" required>
+<input type="date" id="date" required>
+<select id="type">
+<option>Casual Leave</option>
+<option>Sick Leave</option>
+<option>Emergency Leave</option>
+</select>
+<button type="submit">Apply Leave</button>
+</form>
+<h2>Leave Requests</h2>
+<ul id="leaveList"></ul>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
